@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArcticTech | L'Excellence du Froid Ménager</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-tint": "#546067",
+                        "surface-container-high": "#e8e8e8",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#00363d",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed": "#111d23",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#d0e7ea",
+                        "primary": "#111d23",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#004f58",
+                        "on-background": "#1a1c1c",
+                        "inverse-on-surface": "#f0f1f1",
+                        "primary-container": "#263238",
+                        "secondary": "#4d6265",
+                        "secondary-fixed": "#d0e7ea",
+                        "inverse-surface": "#2f3131",
+                        "outline-variant": "#c3c7ca",
+                        "on-tertiary-container": "#00a7bb",
+                        "on-tertiary-fixed": "#001f24",
+                        "on-secondary-fixed-variant": "#364a4d",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-fixed": "#091f21",
+                        "on-primary-container": "#8d9aa1",
+                        "tertiary": "#001f24",
+                        "on-secondary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "on-surface-variant": "#43474a",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#bbc8d0",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#00daf3",
+                        "surface-dim": "#dadada",
+                        "on-primary-fixed-variant": "#3c494f",
+                        "surface": "#f9f9f9",
+                        "primary-fixed-dim": "#bbc8d0",
+                        "primary-fixed": "#d7e4ec",
+                        "secondary-fixed-dim": "#b4cbce",
+                        "outline": "#73787a",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#9cf0ff",
+                        "on-secondary-container": "#53686b",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-bright": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "lg": "48px",
+                        "sm": "16px",
+                        "base": "4px",
+                        "xs": "8px",
+                        "md": "24px",
+                        "gutter": "24px",
+                        "xl": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "tech-data": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "tech-data": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .frosted-glass {
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        .product-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card-hover:hover {
+            box-shadow: 0 20px 25px -5px rgba(38, 50, 56, 0.04), 0 10px 10px -5px rgba(38, 50, 56, 0.02);
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Header: TopNavBar -->
+<header class="fixed w-full top-0 z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-secondary-container dark:border-outline-variant">
+<div class="max-w-container-max mx-auto flex justify-between items-center px-gutter py-sm">
+<div class="flex items-center gap-xl">
+<a class="text-headline-md font-headline-md font-bold tracking-tight text-primary dark:text-on-primary-fixed" href="#">ArcticTech</a>
+<nav class="hidden md:flex items-center gap-md">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-label-caps text-label-caps" href="#">Refrigerators</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors font-label-caps text-label-caps" href="#">Freezers</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors font-label-caps text-label-caps" href="#">Wine Cellars</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors font-label-caps text-label-caps" href="#">Accessories</a>
+</nav>
+</div>
+<div class="flex items-center gap-sm">
+<div class="hidden lg:flex items-center bg-surface-container-low px-sm py-xs rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-48" placeholder="Rechercher..." type="text"/>
+</div>
+<button class="p-xs rounded-full hover:bg-surface-container-low transition-all text-primary">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="md:hidden p-xs rounded-full hover:bg-surface-container-low transition-all text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-[72px]">
+<!-- Hero Section -->
+<section class="relative h-[80vh] flex items-center overflow-hidden bg-primary-container">
+<div class="absolute inset-0 z-0">
+<img alt="ArcticTech Hero" class="w-full h-full object-cover opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCphsb8eFceVLMwrDFn0ia1N1C0UCy5_xXhGcXYunL_KiNtUGwG8egaifFsexmu73HA_hPduDWtJMVhrVGP-j_EWqniwLR4YD7ZTxAMpEZX3FS_4Mv0n_ljvF0qMimhDu9Xi-NDG753x5KadUBaTPkQGD_5w_a3e70TwZjjf9DUfnlf4MQYSv1AITBMmLuSHJevNKyILnEwWuUEMTiEuA1iCKq1zu3Zk6rmDAz8Y7yoM_wvEzrLU6KtzQODcVjEMPUqilyEhYqY-YVI"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-2xl text-white">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-sm tracking-tight leading-tight">L'Excellence de la Fraîcheur</h1>
+<p class="font-body-lg text-body-lg mb-lg opacity-90 leading-relaxed">Découvrez notre nouvelle gamme de froid ménager haute performance. Efficacité énergétique Classe A+++ pour une fraîcheur durable et silencieuse.</p>
+<div class="flex flex-wrap gap-sm">
+<a class="bg-white text-primary px-xl py-sm font-label-caps text-label-caps rounded-sm hover:bg-opacity-90 transition-all uppercase tracking-widest shadow-lg" href="#range">Découvrir notre gamme</a>
+<a class="border border-white text-white px-xl py-sm font-label-caps text-label-caps rounded-sm hover:bg-white hover:text-primary transition-all uppercase tracking-widest" href="#tech">En savoir plus</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Section -->
+<section class="py-xl bg-surface" id="range">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-xl">
+<span class="font-label-caps text-label-caps text-on-tertiary-container uppercase tracking-widest">Nos Univers</span>
+<h2 class="font-headline-md text-headline-md mt-xs">Parcourez nos collections</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Refrigerators -->
+<a class="group relative aspect-[4/5] overflow-hidden rounded-lg bg-secondary-container/20" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A studio shot of a sleek, white French door refrigerator integrated perfectly into a contemporary minimalist kitchen with marble countertops. The lighting is soft and natural, emphasizing the clean lines and technical precision of the appliance. The overall mood is clinical yet inviting, in a bright light-mode aesthetic with glacier blue accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPjGgIJu9utvCVLzKLHw5pFYCoQFb0AHGr-eaMPBCkErGUYg5CJ1aGGQBJczoCnJ8ch2rEsObv1OLiCDVkaR8d8Riu1PkJTofo68yBUDIL9C0kHEby72zYzDDy4gLPbUY4Zpqs4tzQASRenhva166bGjfzImHeN1mnsnS4oCdC1ooIxwSZArrPC9igLR8NQgjxjJ6qCsiri9znzZ-JN6m9BMVqjbh11Y2optAQwnVK0zMX41RMVo9D4D24mFPJ6ZKcI_XPq80iQEFE')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<h3 class="text-white font-headline-sm text-headline-sm">Réfrigérateurs</h3>
+<span class="text-white/70 font-label-caps text-label-caps uppercase tracking-wider">Voir les produits</span>
+</div>
+</a>
+<!-- Freezers -->
+<a class="group relative aspect-[4/5] overflow-hidden rounded-lg bg-secondary-container/20" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A clean, clinical presentation of a premium upright freezer with glass shelving visible through a partially open door. The environment is a bright, white-walled showroom with clinical lighting that highlights the crystalline ice formation and fresh food storage. High-end materials and glacier blue lighting accents communicate technological superiority." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBxqPRiYbRC1UZqlOlL3AFP9Y3AX8yzmoWo7gTDOMH_TFwRpxKxUvS7WBb26m8FvEydcq5Br2W1SYtflSmPGozrCTXWgXJ4puHUneUN7QbPWBSlEi7rKM8F-m9M4El510bUF2Pqo47-uevHayW4bB-bifGgS0gZVpstiNXEV4IQjcp7VtG50XXmwJMYbEcPsQvTjvIRex8WGea1FyW0nl4Nirpp-YEjEBgZOlwP_UvgrTE0gDzWEGN8HYBJbmUcx_KyxwdIXMdpiSng')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<h3 class="text-white font-headline-sm text-headline-sm">Congélateurs</h3>
+<span class="text-white/70 font-label-caps text-label-caps uppercase tracking-wider">Voir les produits</span>
+</div>
+</a>
+<!-- Wine Cellars -->
+<a class="group relative aspect-[4/5] overflow-hidden rounded-lg bg-secondary-container/20" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A luxury built-in wine cellar with dark wood racks and amber LED lighting, showcasing several rows of premium wine bottles. The setting is a sophisticated modern dining area with marble details and anthracite accents. The atmosphere is warm and high-end, focusing on the preservation of excellence and effortless comfort." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHjUyKQSeFdLTKsYEowftdSdEBTbiPHG9PJBJRbZoPgdfMllV1mWEAHQELZuikoIMaR70oqiYBl5E5VUHqIvqu4dKM_NYv5S7OvIxja5qMfHzTr12UggzafFs1KeMjhMedeKZUcWN-lhoEVy_0O6I2RtyKcJ2M9N_h3TpB0_f7sG77YYTA9nMDkpjutOW6ZrpbL6OsjZZGVB0qlbJXJdDujNDPMmix7gnHHGcYqTjmn4OseyXwxDxL4S6DYaJ6hmNocqLbJL7L5iCa')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<h3 class="text-white font-headline-sm text-headline-sm">Caves à Vin</h3>
+<span class="text-white/70 font-label-caps text-label-caps uppercase tracking-wider">Voir les produits</span>
+</div>
+</a>
+<!-- Accessories -->
+<a class="group relative aspect-[4/5] overflow-hidden rounded-lg bg-secondary-container/20" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An organized display of high-tech refrigerator accessories and spare parts, including premium air filters and modular shelf inserts. The visual style is highly technical and organized, using a grid layout with soft top-down lighting on a white surface. The palette is dominated by glacier blue and pure white." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpDBFckXa5xWWAQcyuHVyB5W3kaf0-O81m561pb9VqVlRBJdi3gzbLv_opJIXBoyGpvwnpngSgFBrh6wYQXEH0_COo0--_UWi25Ay13Xf_xBDjt8c9uXPofiVRv4sHNEd8hkUvXFFft2gY40vM28kPUoZHOlMNovMF2MgCfvQo5kRzzKcGiBLHtv5-RgFKx2UStIDVJOJ1DNQimGJfknGoLPyKKhwW3KgAkgP1wDv_KlQpAg1pKWzTfCZ4SDUqEr-A7Gz6Fi5z01rj')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<h3 class="text-white font-headline-sm text-headline-sm">Accessoires</h3>
+<span class="text-white/70 font-label-caps text-label-caps uppercase tracking-wider">Voir les produits</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-sm">
+<div>
+<span class="font-label-caps text-label-caps text-on-tertiary-container uppercase tracking-widest">Incontournables</span>
+<h2 class="font-headline-md text-headline-md mt-xs">Modèles Vedettes</h2>
+</div>
+<a class="text-on-primary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps border-b border-primary/20 pb-1" href="#">Voir tout le catalogue</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-white border border-secondary-container product-card-hover rounded-lg overflow-hidden group">
+<div class="relative aspect-square overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close up product photography of a premium refrigerator handle with brushed metal finish, showing exquisite detail and texture. The lighting creates subtle highlights on the anthracite metal surface against a white backdrop. Professional e-commerce style, minimal and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlzP-1VMldOFKRqT05TEuVJ76oXneo4XZhJuDokU9ylty6yUFWJ4ezeWAp1LClgF-yKMtr4HaxGBxhh2x20h-B_BHMKyrxphU_MV8m42H32H2BJ3zF20pK4zG0IEhx-eg1XbzW-vMhwqi3vdwuXdn2lYCBl4n5P1dCaTHRge_1knfndsyrhXc3BTtxjmYjAGLyh4kMTzeVykqpogs_81Z-e-j47e2qH8W52yQwxzfKdv4wa5ZiBoIWWh_MIdWnEkEMijBIn6pSZS-L"/>
+<div class="absolute top-sm right-sm flex flex-col gap-xs">
+<span class="bg-emerald-500 text-white text-[10px] font-bold px-2 py-1 rounded">CLASSE A+++</span>
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Top Vente</span>
+</div>
+</div>
+<div class="p-md">
+<span class="font-label-caps text-[10px] text-outline uppercase tracking-wider">ArcticTech Pro</span>
+<h3 class="font-headline-sm text-headline-sm mt-1 mb-2">Frigo-Combiné FrostX</h3>
+<p class="text-primary font-bold text-headline-sm mb-4">1 249,00 €</p>
+<button class="w-full bg-primary text-white py-xs font-label-caps text-label-caps rounded-sm hover:bg-on-primary-fixed-variant transition-all uppercase tracking-widest">Ajouter au panier</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white border border-secondary-container product-card-hover rounded-lg overflow-hidden group">
+<div class="relative aspect-square overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A vertical refrigerator with integrated smart display on the door, showing temperature settings and energy usage graphs in a glacier blue UI. The background is a clean white kitchen. High-fidelity photography capturing the technical edge of modern home cooling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe9XTrMk9qvANIup6vu4jvFBRXUadDkxoB4aSEVWeafn5gUDSNJZ4H5xXqxb7eGb3pUS34lOwSiP0U5KGpzR0pxYYMcokwI06vsHLcWcTFlWVBHk4hVial3zBL-clIJa6dqX1OHu8m6wys39QXYM3xiGLlK5fPqT_uLeuOhlf_cCJUhn3rkjAQgoKWqSiHeB2a0srllTuf1VPihhOnyw5ztYxGAtFFqIstQBxVFx3RpXqhUywfil0mYQfNM-BfVWWEkuEW6DRraLVQ"/>
+<div class="absolute top-sm right-sm flex flex-col gap-xs">
+<span class="bg-emerald-500 text-white text-[10px] font-bold px-2 py-1 rounded">CLASSE A+++</span>
+<span class="bg-on-tertiary-container text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Promo</span>
+</div>
+</div>
+<div class="p-md">
+<span class="font-label-caps text-[10px] text-outline uppercase tracking-wider">ArcticTech Elite</span>
+<h3 class="font-headline-sm text-headline-sm mt-1 mb-2">Cave Grand Cru 150</h3>
+<div class="flex items-center gap-xs mb-4">
+<span class="text-primary font-bold text-headline-sm">2 499,00 €</span>
+<span class="text-outline line-through text-body-md">2 890,00 €</span>
+</div>
+<button class="w-full bg-primary text-white py-xs font-label-caps text-label-caps rounded-sm hover:bg-on-primary-fixed-variant transition-all uppercase tracking-widest">Ajouter au panier</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white border border-secondary-container product-card-hover rounded-lg overflow-hidden group">
+<div class="relative aspect-square overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A minimalist side-by-side freezer and refrigerator set in a clinical laboratory-style kitchen environment. The surfaces are pure white and sterile, emphasizing the freshness and preservation capabilities of the units. Soft blue ambient light reflects off the brushed steel handles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD28dB93Q79JOw9s0SVHVz5ZiIpPtnhiVjvv8cJLqjldwniegmZBOiqcqUqJ3QoS_6IJ4WTCA_mXiHGTCQUt5ivjqbydE97FXkJMdOfoiwrC1gsyzViL8qDU2rMlDkczhudTTzCbA-3ngpzCqIEeuR3HaD8UCxa_WddDkpu7rqiQtn4rkKCsElyVbp8sJYxXUNYle_SmbnwwTFDhDGbmiAeoJ6i8g0KVEWLq7P_AmQvCPRv1df1Bast1z49qsUkU5VhibGGzOoSrp0e"/>
+<div class="absolute top-sm right-sm">
+<span class="bg-emerald-500 text-white text-[10px] font-bold px-2 py-1 rounded">CLASSE A+++</span>
+</div>
+</div>
+<div class="p-md">
+<span class="font-label-caps text-[10px] text-outline uppercase tracking-wider">ArcticTech Pro</span>
+<h3 class="font-headline-sm text-headline-sm mt-1 mb-2">Congélateur Vertical IceWall</h3>
+<p class="text-primary font-bold text-headline-sm mb-4">899,00 €</p>
+<button class="w-full bg-primary text-white py-xs font-label-caps text-label-caps rounded-sm hover:bg-on-primary-fixed-variant transition-all uppercase tracking-widest">Ajouter au panier</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white border border-secondary-container product-card-hover rounded-lg overflow-hidden group">
+<div class="relative aspect-square overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Interior view of a luxury refrigerator showing precise organization of fresh vegetables and glass containers on crystalline shelves. The lighting is bright and evenly distributed, highlighting the natural colors of the food. Professional technical photography for a luxury appliances brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm6ftCk5FNo9FHgtEB0zEPbw1PC3HsQfTSm6shcJhhwntSzubFH1JEpQgfX3qJx4-UtQFj2eDQ5FyPGDialC5LXWybM69SXjy_ndyuav8WxdJUJ8WpHelci_O0u8Z19O0KUd99vbl6wcInP2NTOu5H0G2PbhEzKI4KwuhSv5hP83HEH4Z0VaRz1dyWHvMhNJ5di6YnU1QpCmVvdt59ewY-rLu9F0Sn3i9Lc8f6jiqNDQzFCGW3G-FdB6Jc1f517jCnP76WI7P64w10"/>
+<div class="absolute top-sm right-sm">
+<span class="bg-emerald-500 text-white text-[10px] font-bold px-2 py-1 rounded">CLASSE A+++</span>
+</div>
+</div>
+<div class="p-md">
+<span class="font-label-caps text-[10px] text-outline uppercase tracking-wider">ArcticTech Custom</span>
+<h3 class="font-headline-sm text-headline-sm mt-1 mb-2">Modul'Cool Encastrable</h3>
+<p class="text-primary font-bold text-headline-sm mb-4">1 599,00 €</p>
+<button class="w-full bg-primary text-white py-xs font-label-caps text-label-caps rounded-sm hover:bg-on-primary-fixed-variant transition-all uppercase tracking-widest">Ajouter au panier</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reassurance Section -->
+<section class="py-xl bg-primary-container text-on-primary-container">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-xl">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low/10 rounded-full">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl">local_shipping</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-white">Livraison &amp; Installation</h4>
+<p class="text-body-md opacity-70">Par nos experts techniques</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low/10 rounded-full">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl">shield</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-white">Garantie 2 ans</h4>
+<p class="text-body-md opacity-70">Sérénité totale incluse</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low/10 rounded-full">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl">headset_mic</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-white">SAV 24/7</h4>
+<p class="text-body-md opacity-70">Assistance prioritaire</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-low/10 rounded-full">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl">lock</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-white">Paiement Sécurisé</h4>
+<p class="text-body-md opacity-70">Transactions cryptées</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Excellence Section (Additional) -->
+<section class="py-xl bg-white overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+<div class="relative">
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl"></div>
+<div class="relative z-10 border border-secondary-container rounded-lg overflow-hidden shadow-2xl">
+<img class="w-full" data-alt="Detailed macro shot of an advanced compressor system within a high-end refrigerator, showing the precision engineering of copper coils and technological components. The visual aesthetic is clean, technical, and high-contrast, using glacier blue highlights to suggest cooling efficiency. A clinical and professional representation of industrial cooling power." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6p8P2ugZgxIsDrOL5cKz9humkdba4ZBjeeGoF5IkpW5qjxgv6ajd109IIhZuSkzvvafDKH5Lcf1Lu33jgt_bYKNT840aj_ELBOtMDgfm6Xss94oMtsQaPI-doIezQPucyUTPuo3yO2F3qdUo4kS7LMZ3IKcV6-LBYdgQJZe8r-xgHagD6B3Gj8WQmx6czY49Ld18RGQ_zRMfB09xMMmZgdRrFfkd5ywDpKTyqv9jp3nbmb1UAa9VcLJDH0AI0kfSNA0GD2ca-0JP2"/>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-on-tertiary-container uppercase tracking-widest">Innovation ArcticTech</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-md leading-tight">La technologie au service du goût.</h2>
+<p class="text-body-lg text-body-lg text-on-surface-variant mb-xl leading-relaxed">Nos systèmes MultiFlow assurent une température homogène au degré près, prolongeant la fraîcheur de vos produits jusqu'à trois fois plus longtemps. Une ingénierie de précision pour un quotidien sans compromis.</p>
+<div class="space-y-sm">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-tech-data text-tech-data uppercase tracking-wide">Compresseur Inverter Silencieux (35dB)</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-tech-data text-tech-data uppercase tracking-wide">Contrôle Digital via Application</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-tech-data text-tech-data uppercase tracking-wide">Matériaux Antibactériens Ionisés</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer: Shared Component -->
+<footer class="w-full bottom-0 bg-primary-container dark:bg-tertiary-container mt-xl">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-xl">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-1">
+<h2 class="text-headline-sm font-headline-sm text-surface dark:text-surface-bright mb-md">ArcticTech</h2>
+<p class="text-body-md text-on-primary-container/80 leading-relaxed">L'excellence clinique au service du confort humain. Expert en froid ménager depuis 1994.</p>
+</div>
+<!-- Links Columns -->
+<div class="flex flex-col gap-sm">
+<span class="text-label-caps font-label-caps text-on-tertiary-container uppercase tracking-widest mb-xs">Produits</span>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Réfrigérateurs</a>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Congélateurs</a>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Caves à Vin</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="text-label-caps font-label-caps text-on-tertiary-container uppercase tracking-widest mb-xs">Aide &amp; Support</span>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Warranty Information</a>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Support Center</a>
+<a class="text-on-primary-container/80 dark:text-on-tertiary-container/80 hover:text-surface dark:hover:text-surface-bright transition-all font-body-md text-body-md" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="text-label-caps font-label-caps text-on-tertiary-container uppercase tracking-widest mb-xs">Newsletter</span>
+<p class="text-body-md text-on-primary-container/80 mb-sm">Inscrivez-vous pour les dernières innovations.</p>
+<div class="flex bg-surface-container-low/10 p-base rounded-sm">
+<input class="bg-transparent border-none focus:ring-0 text-body-md text-white w-full px-xs" placeholder="Email" type="email"/>
+<button class="bg-white text-primary px-sm py-xs font-label-caps text-label-caps uppercase rounded-sm">OK</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter py-md border-t border-surface/10 flex justify-center">
+<p class="text-body-md font-body-md text-on-primary-container/60 text-center">© 2024 ArcticTech Clinical Excellence. All rights reserved.</p>
+</div>
+</footer>
+<!-- Back to Top Micro-interaction -->
+<button class="fixed bottom-md right-md bg-primary text-white p-sm rounded-full shadow-2xl opacity-0 translate-y-4 transition-all duration-300 pointer-events-none hover:bg-on-primary-fixed-variant z-40" id="backToTop">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+<script>
+        // Simple back to top functionality
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTopBtn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+            }
+        });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Simple cart counter interaction
+        let count = 0;
+        document.querySelectorAll('button:contains("Ajouter au panier")').forEach(btn => {
+            btn.addEventListener('click', () => {
+                count++;
+                const cartBtn = document.querySelector('.material-symbols-outlined:contains("shopping_cart")').parentElement;
+                // Add a simple visual feedback
+                cartBtn.style.transform = 'scale(1.2)';
+                setTimeout(() => cartBtn.style.transform = 'scale(1)', 200);
+            });
+        });
+    </script>
+</body></html>
